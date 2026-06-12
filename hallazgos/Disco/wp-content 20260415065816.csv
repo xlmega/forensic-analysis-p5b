@@ -1,0 +1,10 @@
+Name,"Modified Time","Change Time","Access Time","Created Time",Size,"Flags(Dir)","Flags(Meta)",Known,Location,"MD5 Hash","SHA-256 Hash","MIME Type",Extension
+"[current folder]","2018-07-20 12:05:47 CEST","2018-07-20 12:05:47 CEST","2018-07-23 14:01:16 CEST","2018-07-20 11:48:01 CEST",4096,Allocated,Allocated,unknown,"/img_Disc.E01/var/www/html/wordpress/wp-content/.",,,,
+"[parent folder]","2018-07-23 14:00:15 CEST","2018-07-23 14:00:15 CEST","2018-07-23 14:01:02 CEST","2018-07-20 11:48:00 CEST",4096,Allocated,Allocated,unknown,"/img_Disc.E01/var/www/html/wordpress/wp-content/..",,,,
+languages,"2018-07-20 11:53:07 CEST","2018-07-20 11:53:07 CEST","2018-07-22 15:40:46 CEST","2018-07-20 11:49:11 CEST",4096,Allocated,Allocated,unknown,"/img_Disc.E01/var/www/html/wordpress/wp-content/languages",,,,
+plugins,"2018-07-23 12:26:46 CEST","2018-07-23 12:26:46 CEST","2018-07-23 12:26:47 CEST","2018-07-20 11:48:01 CEST",4096,Allocated,Allocated,unknown,"/img_Disc.E01/var/www/html/wordpress/wp-content/plugins",,,,
+"temp-write-test-1532081147","2018-07-20 12:06:15 CEST","2018-07-20 12:06:15 CEST","2018-07-23 14:02:02 CEST","2018-07-20 12:06:14 CEST",4096,Unallocated,Allocated,unknown,"/img_Disc.E01/var/www/html/wordpress/wp-content/temp-write-test-1532081147",,,,
+themes,"2018-07-23 12:26:46 CEST","2018-07-23 12:26:46 CEST","2018-07-23 12:26:46 CEST","2018-07-20 11:48:01 CEST",4096,Allocated,Allocated,unknown,"/img_Disc.E01/var/www/html/wordpress/wp-content/themes",,,,
+upgrade,"2018-07-20 12:05:33 CEST","2018-07-20 12:05:33 CEST","2018-07-20 12:05:33 CEST","2018-07-20 11:49:12 CEST",4096,Allocated,Allocated,unknown,"/img_Disc.E01/var/www/html/wordpress/wp-content/upgrade",,,,
+uploads,"2018-07-20 12:06:20 CEST","2018-07-20 12:06:20 CEST","2018-07-23 13:08:48 CEST","2018-07-20 11:54:05 CEST",4096,Allocated,Allocated,unknown,"/img_Disc.E01/var/www/html/wordpress/wp-content/uploads",,,,
+index.php,"2012-01-08 18:01:11 CET","2018-07-20 11:48:27 CEST","2018-07-20 11:48:01 CEST","2018-07-20 11:48:01 CEST",28,Allocated,Allocated,unknown,"/img_Disc.E01/var/www/html/wordpress/wp-content/index.php",,,,php

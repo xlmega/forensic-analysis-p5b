@@ -1,0 +1,10 @@
+Name,"Modified Time","Change Time","Access Time","Created Time",Size,"Flags(Dir)","Flags(Meta)",Known,Location,"MD5 Hash","SHA-256 Hash","MIME Type",Extension
+"[current folder]","2018-07-23 08:25:01 CEST","2018-07-23 08:25:01 CEST","2018-07-23 08:25:01 CEST","2018-07-20 11:18:37 CEST",4096,Allocated,Allocated,unknown,"/img_Disc.E01/var/log/apache2/.",,,,
+"[parent folder]","2018-07-23 08:25:02 CEST","2018-07-23 08:25:02 CEST","2018-07-20 12:03:09 CEST","2018-06-27 10:36:27 CEST",4096,Allocated,Allocated,unknown,"/img_Disc.E01/var/log/apache2/..",,,,
+access.log,"2018-07-24 07:19:11 CEST","2018-07-24 07:19:11 CEST","2018-07-23 08:25:01 CEST","2018-07-23 08:25:01 CEST",111514,Allocated,Allocated,unknown,"/img_Disc.E01/var/log/apache2/access.log",,,,log
+access.log.1,"2018-07-23 07:21:41 CEST","2018-07-23 08:25:01 CEST","2018-07-22 08:25:01 CEST","2018-07-22 08:25:01 CEST",9235,Allocated,Allocated,unknown,"/img_Disc.E01/var/log/apache2/access.log.1",,,,1
+access.log.2.gz,"2018-07-22 07:47:12 CEST","2018-07-23 08:25:01 CEST","2018-07-20 12:06:42 CEST","2018-07-23 08:25:01 CEST",7322,Allocated,Allocated,unknown,"/img_Disc.E01/var/log/apache2/access.log.2.gz",,,,gz
+error.log,"2018-07-23 13:10:16 CEST","2018-07-23 13:10:16 CEST","2018-07-23 08:25:01 CEST","2018-07-23 08:25:01 CEST",1369,Allocated,Allocated,unknown,"/img_Disc.E01/var/log/apache2/error.log",,,,log
+error.log.1,"2018-07-23 08:25:01 CEST","2018-07-23 08:25:01 CEST","2018-07-22 08:25:01 CEST","2018-07-22 08:25:01 CEST",678,Allocated,Allocated,unknown,"/img_Disc.E01/var/log/apache2/error.log.1",,,,1
+error.log.2.gz,"2018-07-22 08:25:01 CEST","2018-07-23 08:25:01 CEST","2018-07-20 11:18:41 CEST","2018-07-23 08:25:01 CEST",754,Allocated,Allocated,unknown,"/img_Disc.E01/var/log/apache2/error.log.2.gz",,,,gz
+other_vhosts_access.log,"2018-07-20 11:18:41 CEST","2018-07-20 11:18:41 CEST","2018-07-20 11:18:41 CEST","2018-07-20 11:18:41 CEST",0,Allocated,Allocated,unknown,"/img_Disc.E01/var/log/apache2/other_vhosts_access.log",,,,log

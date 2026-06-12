@@ -1,0 +1,32 @@
+Volatility 3 Framework 2.28.0
+
+PageVAddr	PagePAddr	MappingAddr	Index	DumpSafe	Flags	Output File
+
+0xea0000e5a300	0x3968c000	0x880005864db0	0	True	active,lru,private,referenced,slob_free,uptodate	N/A
+0xea00002885c0	0xa217000	0x880005864db0	1	True	active,lru,private,referenced,slob_free,uptodate	N/A
+0xea0000457040	0x115c1000	0x880005864db0	2	True	active,lru,private,referenced,slob_free,uptodate	N/A
+0xea0000e53280	0x394ca000	0x880005864db0	3	True	active,lru,private,referenced,slob_free,uptodate	N/A
+0xea0000448540	0x11215000	0x880005864db0	4	True	active,lru,private,referenced,slob_free,uptodate	N/A
+0xea000063e440	0x18f91000	0x880005864db0	5	True	active,lru,private,referenced,slob_free,uptodate	N/A
+0xea00002c1e00	0xb078000	0x880005864db0	6	True	active,lru,private,referenced,slob_free,uptodate	N/A
+0xea0000797580	0x1e5d6000	0x880005864db0	7	True	active,lru,private,referenced,slob_free,uptodate	N/A
+0xea0000441280	0x1104a000	0x880005864db0	8	True	active,lru,private,referenced,slob_free,uptodate	N/A
+0xea0000540bc0	0x1502f000	0x880005864db0	9	True	active,lru,private,referenced,slob_free,uptodate	N/A
+0xea0000d082c0	0x3420b000	0x880005864db0	10	True	active,lru,private,referenced,slob_free,uptodate	N/A
+0xea0000d8a900	0x362a4000	0x880005864db0	11	True	active,lru,private,referenced,slob_free,uptodate	N/A
+0xea0000b2fc80	0x2cbf2000	0x880005864db0	12	True	active,lru,private,referenced,slob_free,uptodate	N/A
+0xea0000607a40	0x181e9000	0x880005864db0	13	True	active,lru,private,referenced,slob_free,uptodate	N/A
+0xea0000c7a300	0x31e8c000	0x880005864db0	14	True	active,lru,private,referenced,slob_free,uptodate	N/A
+0xea0000e5df00	0x3977c000	0x880005864db0	15	True	active,lru,private,referenced,slob_free,uptodate	N/A
+0xea0000ad5ec0	0x2b57b000	0x880005864db0	16	True	active,lru,private,referenced,slob_free,uptodate	N/A
+0xea0000a0d200	0x28348000	0x880005864db0	17	True	active,lru,private,referenced,slob_free,uptodate	N/A
+0xea000092adc0	0x24ab7000	0x880005864db0	18	True	active,lru,private,referenced,slob_free,uptodate	N/A
+0xea00000242c0	0x90b000	0x880005864db0	19	True	active,lru,private,referenced,slob_free,uptodate	N/A
+0xea0000dfa400	0x37e90000	0x880005864db0	20	True	active,lru,private,referenced,slob_free,uptodate	N/A
+0xea0000d25b80	0x3496e000	0x880005864db0	21	True	active,lru,private,referenced,slob_free,uptodate	N/A
+0xea000094b800	0x252e0000	0x880005864db0	22	True	active,lru,private,referenced,slob_free,uptodate	N/A
+0xea0000ceba40	0x33ae9000	0x880005864db0	23	True	active,lru,private,referenced,slob_free,uptodate	N/A
+0xea00003883c0	0xe20f000	0x880005864db0	24	True	active,lru,private,referenced,slob_free,uptodate	N/A
+0xea0000ce1240	0x33849000	0x880005864db0	25	True	active,lru,private,referenced,slob_free,uptodate	N/A
+0xea000052e580	0x14b96000	0x880005864db0	26	True	active,lru,private,referenced,slob_free,uptodate	N/A
+0xea000061ae00	0x186b8000	0x880005864db0	27	True	active,lru,private,referenced,slob_free,uptodate	N/A

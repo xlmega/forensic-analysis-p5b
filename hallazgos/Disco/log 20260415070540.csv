@@ -1,0 +1,26 @@
+Name,"Modified Time","Change Time","Access Time","Created Time",Size,"Flags(Dir)","Flags(Meta)",Known,Location,"MD5 Hash","SHA-256 Hash","MIME Type",Extension
+"[current folder]","2018-07-23 08:25:02 CEST","2018-07-23 08:25:02 CEST","2018-07-20 12:03:09 CEST","2018-06-27 10:36:27 CEST",4096,Allocated,Allocated,unknown,/img_Disc.E01/var/log/.,,,,
+"[parent folder]","2018-07-20 11:18:37 CEST","2018-07-20 11:18:37 CEST","2018-06-27 10:25:25 CEST","2018-06-27 10:36:27 CEST",4096,Allocated,Allocated,unknown,/img_Disc.E01/var/log/..,,,,
+amazon,"2018-07-20 11:10:47 CEST","2018-07-20 11:10:47 CEST","2018-07-20 11:10:47 CEST","2018-07-20 11:10:47 CEST",4096,Allocated,Allocated,unknown,"/img_Disc.E01/var/log/amazon",,,,
+apache2,"2018-07-23 08:25:01 CEST","2018-07-23 08:25:01 CEST","2018-07-23 08:25:01 CEST","2018-07-20 11:18:37 CEST",4096,Allocated,Allocated,unknown,"/img_Disc.E01/var/log/apache2",,,,
+apt,"2018-06-27 10:45:13 CEST","2018-06-27 10:45:13 CEST","2018-06-27 10:26:20 CEST","2018-06-27 10:36:27 CEST",4096,Allocated,Allocated,unknown,"/img_Disc.E01/var/log/apt",,,,
+dist-upgrade,"2018-04-09 16:25:18 CEST","2018-06-27 10:36:27 CEST","2018-06-27 10:27:18 CEST","2018-06-27 10:36:27 CEST",4096,Allocated,Allocated,unknown,"/img_Disc.E01/var/log/dist-upgrade",,,,
+fsck,"2018-06-27 10:26:13 CEST","2018-06-27 10:36:27 CEST","2018-06-27 10:25:55 CEST","2018-06-27 10:36:27 CEST",4096,Allocated,Allocated,unknown,"/img_Disc.E01/var/log/fsck",,,,
+letsencrypt,"2018-07-20 11:39:37 CEST","2018-07-20 11:39:37 CEST","2018-07-20 11:27:09 CEST","2018-07-20 11:27:09 CEST",4096,Allocated,Allocated,unknown,"/img_Disc.E01/var/log/letsencrypt",,,,
+lxd,"2017-12-07 22:54:44 CET","2018-06-27 10:36:27 CEST","2018-06-27 10:27:18 CEST","2018-06-27 10:36:27 CEST",4096,Allocated,Allocated,unknown,"/img_Disc.E01/var/log/lxd",,,,
+unattended-upgrades,"2018-07-20 23:33:59 CEST","2018-07-20 23:33:59 CEST","2018-06-27 10:27:18 CEST","2018-06-27 10:36:27 CEST",4096,Allocated,Allocated,unknown,"/img_Disc.E01/var/log/unattended-upgrades",,,,
+alternatives.log,"2018-07-20 11:25:59 CEST","2018-07-20 11:25:59 CEST","2018-07-20 11:17:07 CEST","2018-07-20 11:17:07 CEST",1409,Allocated,Allocated,unknown,"/img_Disc.E01/var/log/alternatives.log",,,,log
+auth.log,"2018-07-24 07:17:01 CEST","2018-07-24 07:17:01 CEST","2018-07-22 08:25:01 CEST","2018-07-22 08:25:01 CEST",100868,Allocated,Allocated,unknown,"/img_Disc.E01/var/log/auth.log",,,,log
+auth.log.1,"2018-07-22 08:25:01 CEST","2018-07-22 08:25:01 CEST","2018-07-20 11:10:35 CEST","2018-07-20 11:10:35 CEST",106764,Allocated,Allocated,unknown,"/img_Disc.E01/var/log/auth.log.1",,,,1
+btmp,"2018-07-23 23:54:26 CEST","2018-07-23 23:54:26 CEST","2018-06-27 10:25:58 CEST","2018-06-27 10:36:27 CEST",31104,Allocated,Allocated,unknown,"/img_Disc.E01/var/log/btmp",,,,
+cloud-init-output.log,"2018-07-20 11:10:47 CEST","2018-07-20 11:10:47 CEST","2018-07-20 11:10:31 CEST","2018-07-20 11:10:31 CEST",4152,Allocated,Allocated,unknown,"/img_Disc.E01/var/log/cloud-init-output.log",,,,log
+cloud-init.log,"2018-07-20 11:10:47 CEST","2018-07-20 11:10:47 CEST","2018-07-20 11:10:31 CEST","2018-07-20 11:10:31 CEST",136978,Allocated,Allocated,unknown,"/img_Disc.E01/var/log/cloud-init.log",,,,log
+dpkg.log,"2018-07-20 11:40:11 CEST","2018-07-20 11:40:11 CEST","2018-06-27 10:45:13 CEST","2018-06-27 10:45:13 CEST",95580,Allocated,Allocated,unknown,"/img_Disc.E01/var/log/dpkg.log",,,,log
+kern.log,"2018-07-22 08:25:01 CEST","2018-07-22 08:25:01 CEST","2018-07-22 08:25:01 CEST","2018-07-22 08:25:01 CEST",0,Allocated,Allocated,unknown,"/img_Disc.E01/var/log/kern.log",,,,log
+kern.log.1,"2018-07-20 16:07:37 CEST","2018-07-22 08:25:01 CEST","2018-07-20 11:10:35 CEST","2018-07-20 11:10:35 CEST",57648,Allocated,Allocated,unknown,"/img_Disc.E01/var/log/kern.log.1",,,,1
+lastlog,"2018-07-20 11:16:46 CEST","2018-07-20 11:16:46 CEST","2018-07-20 11:16:46 CEST","2018-06-27 10:36:27 CEST",292292,Allocated,Allocated,unknown,"/img_Disc.E01/var/log/lastlog",,,,
+syslog,"2018-07-24 07:17:01 CEST","2018-07-24 07:17:01 CEST","2018-07-23 08:25:02 CEST","2018-07-23 08:25:02 CEST",26995,Allocated,Allocated,unknown,"/img_Disc.E01/var/log/syslog",,,,
+syslog.1,"2018-07-23 08:25:02 CEST","2018-07-23 08:25:02 CEST","2018-07-22 08:25:01 CEST","2018-07-22 08:25:01 CEST",28215,Allocated,Allocated,unknown,"/img_Disc.E01/var/log/syslog.1",,,,1
+syslog.1.gz,"2018-07-22 08:25:01 CEST","2018-07-23 08:25:02 CEST","2018-07-20 11:10:35 CEST","2018-07-23 08:25:02 CEST",24293,Unallocated,Allocated,unknown,"/img_Disc.E01/var/log/syslog.1.gz",,,,gz
+syslog.2.gz,"2018-07-22 08:25:01 CEST","2018-07-23 08:25:02 CEST","2018-07-20 11:10:35 CEST","2018-07-23 08:25:02 CEST",24293,Allocated,Allocated,unknown,"/img_Disc.E01/var/log/syslog.2.gz",,,,gz
+wtmp,"2018-07-20 12:08:11 CEST","2018-07-20 12:08:11 CEST","2018-07-20 12:08:11 CEST","2018-06-27 10:36:27 CEST",3072,Allocated,Allocated,unknown,"/img_Disc.E01/var/log/wtmp",,,,
